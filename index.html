@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Mesada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de Mesada - Lolo e MayMay</h1>
+        <div class="info-mesada">
+            <p>Valor por tarefa: <span id="valorPorTarefa">R$ 0,84</span></p>
+        </div>
+
+        <div class="data-container">
+            <label for="dataInput">Data:</label>
+            <input type="date" id="dataInput">
+        </div>
+
+        <div class="secao">
+            <h2>Lolo</h2>
+            <div class="tarefas">
+                <label>
+                    <input type="checkbox" data-filho="lolo" data-tarefa="cachorras"> Passear com as cachorras
+                </label>
+                <label>
+                    <input type="checkbox" data-filho="lolo" data-tarefa="duolingo"> Fazer Duolingo
+                </label>
+            </div>
+            <p class="mesada-individual">Mesada de Lolo: <span id="mesadaLolo">R$ 0,00</span></p>
+        </div>
+
+        <div class="secao">
+            <h2>MayMay</h2>
+            <div class="tarefas">
+                <label>
+                    <input type="checkbox" data-filho="maymay" data-tarefa="cachorras"> Passear com as cachorras
+                </label>
+                <label>
+                    <input type="checkbox" data-filho="maymay" data-tarefa="duolingo"> Fazer Duolingo
+                </label>
+            </div>
+            <p class="mesada-individual">Mesada de MayMay: <span id="mesadaMayMay">R$ 0,00</span></p>
+        </div>
+        
+        <div class="total-mes">
+            <h3>Total Acumulado no Mês</h3>
+            <div class="mes-selector-container">
+                <label for="mesSelector">Selecionar Mês:</label>
+                <select id="mesSelector"></select>
+            </div>
+            <div class="totais-acumulados">
+                <p>Lolo: <span id="totalLoloMes">R$ 0,00</span></p>
+                <p>MayMay: <span id="totalMayMayMes">R$ 0,00</span></p>
+            </div>
+        </div>
+
+        <div class="historico-mensal">
+            <h3>Histórico Diário</h3>
+            <ul id="listaHistorico"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
